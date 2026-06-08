@@ -1,66 +1,115 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+"use client";
+
+import Navbar from '@/components/Navbar';
+import Hero from '@/components/Hero';
+import Capabilities from '@/components/Capabilities';
+import ResearchNodes from '@/components/ResearchNodes';
+import Stats from '@/components/Stats';
+import Footer from '@/components/Footer';
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.tsx file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main>
+      <Navbar />
+
+      <Hero />
+
+      {/* Partners Bar */}
+      <section style={{
+        background: 'var(--surface-container-lowest)',
+        padding: '48px 0',
+        borderTop: '1px solid var(--navbar-border)',
+        borderBottom: '1px solid var(--navbar-border)'
+      }}>
+        <div className="container-max px-desktop" style={{
+          display: 'flex',
+          justifyContent: 'space-between',
+          alignItems: 'center',
+          flexWrap: 'wrap',
+          gap: '32px'
+        }}>
+          <span className="text-label-mono" style={{ color: 'var(--on-surface-variant)', opacity: 0.5, fontSize: '12px', letterSpacing: '0.1em' }}>
+            TRUSTED PARTNERS
+          </span>
+          <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '16px' }}>
+            {['SingularityNET', 'Novamente LLC', 'Biomind LLC', 'Humanity+'].map(partner => (
+              <div key={partner} className="pill-active" style={{
+                background: 'white',
+                color: '#131313',
+                padding: '12px 24px',
+                borderRadius: 'var(--radius-full)',
+                fontWeight: 'bold',
+                fontSize: '14px',
+                minWidth: '120px',
+                textAlign: 'center'
+              }}>
+                {partner}
+              </div>
+            ))}
+          </div>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      <Capabilities />
+
+      <ResearchNodes />
+
+      <Stats />
+
+      {/* Orange CTA Band */}
+      <section style={{
+        background: 'var(--vibrant-orange)',
+        padding: '80px 0',
+        position: 'relative',
+        overflow: 'hidden'
+      }}>
+        <div className="grid-bg" style={{ position: 'absolute', inset: 0, opacity: 0.1 }}></div>
+        <div className="container-max px-desktop" style={{ position: 'relative', zIndex: 10 }}>
+          <h2 className="text-headline-lg" style={{ color: 'white', marginBottom: '40px', maxWidth: '672px' }}>
+            Advancing the Frontier of Human-Centered AI Together
+          </h2>
+          <div style={{ display: 'flex', gap: '24px', flexWrap: 'wrap' }}>
+            <button style={{
+              padding: '16px 40px',
+              border: '2px solid white',
+              background: 'transparent',
+              color: 'white',
+              borderRadius: 'var(--radius-full)',
+              fontWeight: 'bold',
+              cursor: 'pointer',
+              transition: 'all 0.2s'
+            }} onMouseEnter={(e) => {
+              e.currentTarget.style.background = 'white';
+              e.currentTarget.style.color = 'var(--vibrant-orange)';
+            }} onMouseLeave={(e) => {
+              e.currentTarget.style.background = 'transparent';
+              e.currentTarget.style.color = 'white';
+            }}>
+              View Publications
+            </button>
+            <button style={{
+              padding: '16px 40px',
+              border: '2px solid white',
+              background: 'transparent',
+              color: 'white',
+              borderRadius: 'var(--radius-full)',
+              fontWeight: 'bold',
+              cursor: 'pointer',
+              transition: 'all 0.2s'
+            }} onMouseEnter={(e) => {
+              e.currentTarget.style.background = 'white';
+              e.currentTarget.style.color = 'var(--vibrant-orange)';
+            }} onMouseLeave={(e) => {
+              e.currentTarget.style.background = 'transparent';
+              e.currentTarget.style.color = 'white';
+            }}>
+              GitHub Repository
+            </button>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <Footer />
+    </main>
   );
 }
