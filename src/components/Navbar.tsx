@@ -18,7 +18,9 @@ const Navbar = () => {
 
         if (typeof window !== 'undefined') {
             const isLight = document.documentElement.classList.contains('light');
-            setTheme(isLight ? 'light' : 'dark');
+            if ((isLight && theme !== 'light') || (!isLight && theme !== 'dark')) {
+                setTheme(isLight ? 'light' : 'dark');
+            }
         }
 
         return () => window.removeEventListener('scroll', handleScroll);

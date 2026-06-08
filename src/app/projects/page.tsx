@@ -25,7 +25,7 @@ export default function ProjectsPage() {
                         <p className="text-body-lg" style={{ color: 'var(--on-surface-variant)' }}>
                             Our portfolio spans sophisticated commercial AI solutions and pioneering R&D ventures.
                             Leveraging the power of <span style={{ color: 'var(--primary)' }}>OpenCog</span>,
-                            we build systems that don't just process data—they reason, learn, and innovate.
+                            we build systems that don&apos;t just process data—they reason, learn, and innovate.
                         </p>
                     </div>
                 </div>
@@ -192,7 +192,7 @@ export default function ProjectsPage() {
 
             {/* YaNetu Section */}
             <section style={{ padding: '96px 0', background: 'var(--surface-container-low)', borderTop: '1px solid rgba(85, 68, 52, 0.15)', borderBottom: '1px solid rgba(85, 68, 52, 0.15)' }}>
-                <div className="container-max px-desktop" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '64px' }} className="md:flex-row">
+                <div className="container-max px-desktop md:flex-row" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '64px' }}>
                     <div style={{ flex: 1 }} className="order-2 md:order-1">
                         <span style={{
                             display: 'inline-block',
@@ -230,7 +230,7 @@ export default function ProjectsPage() {
 
             {/* CTA Strip */}
             <section style={{ padding: '64px 0', background: 'var(--vibrant-orange)', position: 'relative', overflow: 'hidden' }}>
-                <div className="container-max px-desktop" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', alignItems: 'center', gap: '32px', position: 'relative', zIndex: 10 }} className="md:flex-row">
+                <div className="container-max px-desktop md:flex-row" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', alignItems: 'center', gap: '32px', position: 'relative', zIndex: 10 }}>
                     <h3 className="text-headline-md" style={{ color: 'white' }}>Have a project in mind? Get in touch.</h3>
                     <button className="btn-vibrant" style={{ background: 'var(--surface)', color: 'var(--on-surface)', padding: '16px 40px' }}>CONTACT US</button>
                 </div>

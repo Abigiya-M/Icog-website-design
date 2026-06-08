@@ -213,7 +213,7 @@ export default function InsightsPage() {
                     }}></div>
                     <div style={{ position: 'relative', zIndex: 10, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'space-between', gap: '48px' }} className="md:flex-row">
                         <div style={{ maxWidth: '448px', textAlign: 'center' }} className="md:text-left">
-                            <h2 className="text-headline-lg" style={{ color: 'var(--on-primary-container)', marginBottom: '16px' }}>Stay current with iCog's thinking.</h2>
+                            <h2 className="text-headline-lg" style={{ color: 'var(--on-primary-container)', marginBottom: '16px' }}>Stay current with iCog&apos;s thinking.</h2>
                             <p className="text-body-md" style={{ color: 'rgba(101, 58, 0, 0.8)' }}>
                                 Join 5,000+ researchers and visionaries receiving our bi-weekly dispatch on the state of AGI.
                             </p>

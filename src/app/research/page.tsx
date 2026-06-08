@@ -2,7 +2,6 @@
 
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import Link from 'next/link';
 
 export default function ResearchPage() {
     return (
@@ -41,7 +40,7 @@ export default function ResearchPage() {
                         AI Research & <br />Development
                     </h1>
                     <p className="text-body-lg" style={{ color: 'var(--on-surface-variant)', maxWidth: '672px', margin: '0 auto 48px' }}>
-                        At iCog Labs, we are pushing the boundaries of what's possible in the realm of artificial intelligence.
+                        At iCog Labs, we are pushing the boundaries of what&apos;s possible in the realm of artificial intelligence.
                         Our research is dedicated to the humble pursuit of creating machines that can think, learn, and reason as we do,
                         but with the scale and precision only digital systems can achieve.
                     </p>
@@ -148,7 +147,7 @@ export default function ResearchPage() {
                     <div style={{ maxWidth: '896px' }}>
                         <span className="text-label-mono" style={{ color: 'rgba(0, 0, 0, 0.6)', display: 'block', marginBottom: '24px', letterSpacing: '0.2em' }}>OUR MISSION</span>
                         <blockquote className="text-accent-serif" style={{ fontSize: '40px', lineHeight: '1.2', color: 'rgba(0,0,0,0.85)', marginBottom: '32px' }}>
-                            "We are committed to advancing science for all humanity, leveraging the intellectual power of the Global South to leapfrog technological barriers and define the future of AGI."
+                            &quot;We are committed to advancing science for all humanity, leveraging the intellectual power of the Global South to leapfrog technological barriers and define the future of AGI.&quot;
                         </blockquote>
                         <p className="text-label-mono" style={{ color: 'black', fontWeight: 'bold' }}>iCog Labs Leadership Council</p>
                     </div>

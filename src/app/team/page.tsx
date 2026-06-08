@@ -235,7 +235,7 @@ export default function TeamPage() {
                     <div className="container-max px-desktop" style={{ textAlign: 'center' }}>
                         <h2 className="text-display-lg" style={{ marginBottom: '32px' }}>Build the future of <br /><span style={{ color: 'var(--primary-container)' }}>AI in Africa</span></h2>
                         <p className="text-body-lg" style={{ color: 'var(--on-surface-variant)', maxWidth: '640px', margin: '0 auto 48px' }}>
-                            Join a mission that matters. We're looking for curious minds, technical experts, and bold dreamers to push the boundaries of what's possible.
+                            Join a mission that matters. We&apos;re looking for curious minds, technical experts, and bold dreamers to push the boundaries of what&apos;s possible.
                         </p>
                         <button className="btn-vibrant" style={{ padding: '20px 48px', fontSize: '18px' }}>View All Positions</button>
                     </div>
